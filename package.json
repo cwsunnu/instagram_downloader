@@ -1,0 +1,11 @@
+{
+  "name": "insta-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@jerrycoder/instagram-api": "^2.5.9"
+  }
+}
